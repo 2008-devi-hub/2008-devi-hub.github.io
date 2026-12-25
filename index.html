@@ -55,13 +55,13 @@
         </h1>
 
         <p class="hero-lead">
-          Unlike shared-room agent chats that multiply context costs and bleed secrets across peers, MONAA Co. spawns isolated domain brains backed by <strong>MONAA-Guard v0.3.4</strong>, blind falsifier verification, and real <span class="mono">Linux 7.3.9-0-virt</span> microVMs across Windows, macOS, and Linux.
+          Unlike shared-room agent chats that multiply context costs and leak sensitive credentials across peers, MONAA Co. spawns isolated domain brains backed by <strong>MONAA-Guard v0.3.4</strong>, blind falsifier verification, and real <span class="mono">Linux 7.3.9-0-virt</span> microVMs across Windows, macOS, and Linux.
         </p>
 
         <div class="hero-cta-row">
           <a class="btn btn-primary" href="#pass">Start 30-Day Workspace Pass &rarr;</a>
           <a class="btn btn-secondary" href="#moe2">See Why Shared Rooms Fail</a>
-          <a class="btn btn-ghost" href="https://monaa.tech/workbench/" target="_blank" rel="noopener noreferrer">Live Benchmark Workbench</a>
+          <a class="btn btn-subtle" href="https://monaa.tech/workbench/" target="_blank" rel="noopener noreferrer">Live Benchmark Workbench</a>
         </div>
 
         <p class="claim-disclosure mono">
@@ -148,9 +148,9 @@
                 <td>Independent orthogonal priors scored blindly by an air-gapped falsifier judge with zero builder chain-of-thought.</td>
               </tr>
               <tr>
-                <td><strong>Secret &amp; Policy Isolation</strong></td>
-                <td>Cross-agent secret bleed whenever one peer emits keys or logs.</td>
-                <td>Gate B secret scrubbing + <span class="mono">cross_brain_transcript_leaks == 0</span> + in-memory command blocking.</td>
+                <td><strong>Credential &amp; Policy Isolation</strong></td>
+                <td>Cross-agent credential bleed whenever one peer emits keys or logs.</td>
+                <td>Gate B credential scrubbing + <span class="mono">cross_brain_transcript_leaks == 0</span> + in-memory command blocking.</td>
               </tr>
               <tr>
                 <td><strong>Promotion &amp; Selection</strong></td>
@@ -245,7 +245,7 @@
     <section id="connect" class="connect-section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker mono">ZERO MANUAL API KEYS &middot; OAUTH 2.1 + PKCE S256</span>
+          <span class="section-kicker mono">ZERO MANUAL KEYS &middot; OAUTH 2.1 + PKCE S256</span>
           <h2>Connect your AI client in one click.</h2>
           <p>
             Every client authenticates via browser login through <span class="mono">auth.monaafor.me</span> using RFC 8414/9728 discovery, Client ID Metadata Documents, RFC 7591 dynamic registration, or RFC 8628 device pairing. Global US / EU / IN <span class="mono">monaa.dev/mcp</span> nodes verify <span class="mono">Ed25519</span> tokens locally in microseconds.
@@ -261,7 +261,7 @@
               </div>
               <span class="pill-free mono">OAuth 2.1</span>
             </div>
-            <p>Add <span class="mono">monaa.dev/mcp</span> in Antigravity MCP Servers. Sign in once in the browser when prompted&mdash;no API key pasted to disk.</p>
+            <p>Add <span class="mono">monaa.dev/mcp</span> in Antigravity MCP Servers. Sign in once in the browser when prompted&mdash;no static key pasted to disk.</p>
             <pre class="code-box"><code id="cfg-antigravity">{
   "mcpServers": {
     "monaa": {
@@ -287,7 +287,7 @@
             <pre class="code-box"><code id="cfg-claude">claude mcp add --transport http monaa https://monaa.dev/mcp</code></pre>
             <div class="card-actions">
               <button class="copy-btn" type="button" data-copy-target="cfg-claude">Copy Command</button>
-              <button class="copy-btn ghost" type="button" data-copy-text="https://monaa.dev/mcp">Copy URL</button>
+              <button class="copy-btn subtle" type="button" data-copy-text="https://monaa.dev/mcp">Copy URL</button>
             </div>
           </article>
 

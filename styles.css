@@ -252,12 +252,12 @@ a {
   border-color: var(--ink);
 }
 
-.btn-ghost {
+.btn-subtle {
   background: transparent;
   color: var(--muted);
 }
 
-.btn-ghost:hover {
+.btn-subtle:hover {
   color: var(--ink);
 }
 
@@ -565,7 +565,7 @@ a {
   border-color: var(--ink);
 }
 
-.copy-btn.ghost {
+.copy-btn.subtle {
   background: transparent;
 }
 
