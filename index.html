@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MONAA Co. — MoE 2.0: Inference-Time Mixture of Experts | monaafor.me</title>
+  <meta name="description" content="MoE 2.0: Turn 1 AI into 5 separate verified brains with up to 80.1% less input-token burn (5.02x clean context runway). Proprietary Windows, macOS & Linux Desktop, IDE .vsix, and monaa CLI.">
+  <meta property="og:title" content="MONAA Co. — MoE 2.0 Enterprise Runtime">
+  <meta property="og:description" content="Turn 1 AI into 5 air-gapped verified brains with up to 80.1% less input-token burn (5.02x clean context runway) and MONAA-Guard v0.3.4 built in.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://monaafor.me/">
+  <meta name="theme-color" content="#FAF9F5" id="meta-theme-color">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF9F5'/%3E%3Cpath d='M8 46L23 18h10L18 46H8zm24-28h6l-8 16 5 11-5-1L23 33l9-15zm9 0h10l15 28H56L41 18z' fill='%23CB171E'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="MONAA Co. home">
+        <img class="brand-logo" src="assets/logo.jpg" alt="MONAA monogram" width="32" height="32">
+        <span class="brand-name">MONAA <span class="brand-accent">Co.</span></span>
+        <span class="brand-sub">monaafor.me</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#moe2">MoE 2.0</a>
+        <a href="#bundle">Enterprise Bundle</a>
+        <a href="#connect">Connect</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="https://monaa.dev" target="_blank" rel="noopener noreferrer">monaa.dev</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+          <span id="theme-label">Dark</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#pass">Get 30-Day Pass &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>MONAA Co. &middot; Inference-Time Mixture of Experts &middot; Zero-Key OAuth 2.1</span>
+        </div>
+
+        <h1 class="hero-title">
+          MoE 2.0: Inference-Time Mixture of Experts &mdash; Turn 1 AI Into 5 Separate Verified Brains With Up to 80.1% Less Input-Token Burn (<span class="mono">5.02x</span> Clean Context Runway).
+        </h1>
+
+        <p class="hero-lead">
+          Unlike shared-room agent chats that multiply context costs and bleed secrets across peers, MONAA Co. spawns isolated domain brains backed by <strong>MONAA-Guard v0.3.4</strong>, blind falsifier verification, and real <span class="mono">Linux 7.3.9-0-virt</span> microVMs across Windows, macOS, and Linux.
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="btn btn-primary" href="#pass">Start 30-Day Workspace Pass &rarr;</a>
+          <a class="btn btn-secondary" href="#moe2">See Why Shared Rooms Fail</a>
+          <a class="btn btn-ghost" href="https://monaa.tech/workbench/" target="_blank" rel="noopener noreferrer">Live Benchmark Workbench</a>
+        </div>
+
+        <p class="claim-disclosure mono">
+          Measured baseline: up to 80.1% clean <span class="mono">o200k_base</span> input compaction (<span class="mono">5.02x</span> context runway; <span class="mono">-67.9%</span> across 20 verbatim multi-turn artifacts; <span class="mono">-51.2%</span> <span class="mono">$/solved</span> on held-out OSS benchmark corpus; methodology published at monaa.tech/workbench/).
+        </p>
+
+        <div class="status-strip" role="status" aria-live="polite">
+          <div class="status-pill" id="badge-auth" data-state="checking">
+            <span class="status-led" aria-hidden="true"></span>
+            <span class="mono">auth.monaafor.me</span>
+            <span class="status-text" id="badge-auth-text">Checking gateway&hellip;</span>
+          </div>
+          <div class="status-pill" id="badge-google" data-state="checking">
+            <span class="status-led" aria-hidden="true"></span>
+            <span class="mono">Google Sign-In</span>
+            <span class="status-text" id="badge-google-text">Probing&hellip;</span>
+          </div>
+          <div class="status-pill" id="badge-mcp" data-state="checking">
+            <span class="status-led" aria-hidden="true"></span>
+            <span class="mono">monaa.dev/mcp</span>
+            <span class="status-text" id="badge-mcp-text">Checking edge&hellip;</span>
+          </div>
+          <div class="status-pill" data-state="online">
+            <span class="status-led" aria-hidden="true"></span>
+            <span class="mono">Ed25519 JWKS</span>
+            <span class="status-text" id="badge-kid">Offline verify ready</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pass" class="pass-section" aria-label="Enterprise and founding workspace pass">
+      <div class="container">
+        <div class="pass-banner">
+          <div class="pass-copy">
+            <span class="section-kicker mono">ACCESS PASS &middot; ENTERPRISE &amp; FOUNDING TEAMS</span>
+            <h2>30-Day Enterprise &amp; Founding Workspace Pass</h2>
+            <p class="pass-sub mono">Verified Google Sign-Up &middot; Zero Card &middot; Zero Auto-Freeze</p>
+            <p>
+              Unlock the unified proprietary Desktop App, IDE Side-Panel (<span class="mono">.vsix</span>), and <span class="mono">monaa</span> CLI in one Google sign-in with local OS vault encryption and built-in <span class="mono">MONAA-Guard v0.3.4</span> wire-shield protection. Workspaces remain readable after day 30 with no silent lockout.
+            </p>
+          </div>
+          <div class="pass-actions">
+            <a class="btn btn-primary" href="https://monaafor.me/#connect">Unlock on monaafor.me &rarr;</a>
+            <a class="btn btn-secondary" href="https://auth.monaafor.me/pair" target="_blank" rel="noopener noreferrer">Pair CLI Device</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="moe2" class="contrast-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">MAST 14-FAILURE-MODE MITIGATION (arXiv:2503.13657)</span>
+          <h2>Why air-gapped MoE 2.0 beats shared-room multi-agent chats.</h2>
+          <p>
+            Analysis of 1,600+ multi-agent execution traces shows shared-room frameworks break down systematically across specification drift, inter-agent misalignment, and weak verification. MONAA Co. replaces broadcast chat rooms with <strong>1 AI &rarr; 5 Air-Gapped Brains</strong>.
+          </p>
+        </div>
+
+        <div class="table-scroll" role="region" aria-label="Architecture comparison table" tabindex="0">
+          <table class="contrast-table">
+            <thead>
+              <tr>
+                <th>Architecture Dimension</th>
+                <th>Shared-Room Multi-Agent Chat</th>
+                <th class="col-moe">MONAA Co. &middot; MoE 2.0</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Agent Topology</strong></td>
+                <td>All peers read and echo one broadcast room transcript.</td>
+                <td><strong>1 AI &rarr; 5 Air-Gapped Brains</strong> with strict SQLite <span class="mono">brain_id</span> isolation and zero shared scratchpads.</td>
+              </tr>
+              <tr>
+                <td><strong>Token Cost Scaling</strong></td>
+                <td><span class="mono">O(N&sup2;)</span> room token multiplication per debate turn.</td>
+                <td>Compact task envelopes + <strong>MONAA-Guard v0.3.4</strong> pre-dispatch compaction (up to 80.1% clean input reduction).</td>
+              </tr>
+              <tr>
+                <td><strong>Reasoning Failure Mode</strong></td>
+                <td>Sycophantic groupthink reinforces peer errors early.</td>
+                <td>Independent orthogonal priors scored blindly by an air-gapped falsifier judge with zero builder chain-of-thought.</td>
+              </tr>
+              <tr>
+                <td><strong>Secret &amp; Policy Isolation</strong></td>
+                <td>Cross-agent secret bleed whenever one peer emits keys or logs.</td>
+                <td>Gate B secret scrubbing + <span class="mono">cross_brain_transcript_leaks == 0</span> + in-memory command blocking.</td>
+              </tr>
+              <tr>
+                <td><strong>Promotion &amp; Selection</strong></td>
+                <td>Unverified chat consensus ends the run prematurely.</td>
+                <td>Pareto ratchet (primary up, holdout non-regressing), <span class="mono">k &ge; 2</span> promotion gate, and SHA-256 WORM receipts.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="bundle" class="pillars-section">
+      <div class="container">
+        <div class="section-head compact">
+          <span class="section-kicker mono">UNIFIED PROPRIETARY BUNDLE &middot; 3 OS &times; 3 SURFACES</span>
+          <h2>One runtime spine across every workstation and editor.</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num mono">SURFACE 01 &middot; DESKTOP</span>
+            <h3>3-OS Desktop App</h3>
+            <p>Native Mission Control for <strong>Windows 11/10</strong> (<span class="mono">.msi / .exe</span>), <strong>macOS</strong> (<span class="mono">.dmg</span>), and <strong>Linux</strong> (<span class="mono">.AppImage / VPC</span>) with simple <strong>Off &middot; Browser &middot; Low &middot; High</strong> tier pills.</p>
+            <ul class="pillar-list mono">
+              <li>Low: ~96 MB headless Linux shell VM</li>
+              <li>High: ~164 MB Pixman Wayland GUI VM</li>
+              <li>0 MB host RAM when off or on hold</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num mono">SURFACE 02 &middot; EDITOR</span>
+            <h3>IDE AI Side-Panel (<span class="mono">.vsix</span>)</h3>
+            <p>Drop-in proprietary extension for <strong>Cursor</strong>, <strong>VS Code</strong>, and <strong>Windsurf</strong>. Zero runtime npm dependencies, deterministic pure-Rust packaging, and live token/brain controls inside a compact 360px drawer.</p>
+            <ul class="pillar-list mono">
+              <li>5.1 KB reproducible pure-Rust .vsix</li>
+              <li>MoE tournament runner &amp; approvals</li>
+              <li>1-click device AI optimization</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num mono">SURFACE 03 &middot; TERMINAL</span>
+            <h3><span class="mono">monaa</span> CLI</h3>
+            <p>Symbol-stripped proprietary native binary (<strong>649 KB</strong> release build) giving engineers full terminal control over auth leases, Separate Brains, MoE tournaments, and offline <span class="mono">.vsix</span> packaging.</p>
+            <ul class="pillar-list mono">
+              <li>Mandatory Ed25519 lease verification</li>
+              <li>MONAA-Guard v0.3.4 built in</li>
+              <li>CI &amp; headless SSH friendly</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="benchmarks" class="metrics-section" aria-label="Verified v0.3.4 benchmarks">
+      <div class="container">
+        <div class="section-head compact">
+          <span class="section-kicker mono">VERIFIED &middot; MONAA-GUARD v0.3.4 &amp; MONAA-RUNTIME</span>
+          <h2>Measured engineering bounds, zero hand-waving.</h2>
+        </div>
+
+        <div class="metrics-grid">
+          <article class="metric-card">
+            <div class="metric-value mono">80.1%</div>
+            <h3>Up to Clean Compaction</h3>
+            <p>Clean <span class="mono">o200k_base</span> reduction before prompt dispatch (<span class="mono">5.02x</span> runway; <span class="mono">-67.9%</span> across 20 verbatim multi-turn artifacts).</p>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-value mono">&minus;51.2%</div>
+            <h3>$/Solved on Held-Out OSS</h3>
+            <p>Measured cost-per-solved-task reduction alongside <span class="mono">&minus;87.9%</span> closed-loop effective tokens and <span class="mono">15/15</span> unit-test <span class="mono">pass@1</span>.</p>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-value mono">10 &mu;s</div>
+            <h3>In-Memory Wire-Shield</h3>
+            <p>Pre-execution policy bounds (<span class="mono">8&ndash;12 &mu;s</span> p50, <span class="mono">0.0%</span> benign false positives) blocking destructive commands and key leaks.</p>
+          </article>
+
+          <article class="metric-card">
+            <div class="metric-value mono">Low / High</div>
+            <h3>Elastic MicroVM Tiers</h3>
+            <p>Progressive-disclosure tiers backed by <span class="mono">Linux 7.3.9-0-virt</span>: <strong>Low</strong> (<span class="mono">~96 MB</span> shell) and <strong>High</strong> (<span class="mono">163.8 MB</span> measured Wayland GUI).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="connect" class="connect-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono">ZERO MANUAL API KEYS &middot; OAUTH 2.1 + PKCE S256</span>
+          <h2>Connect your AI client in one click.</h2>
+          <p>
+            Every client authenticates via browser login through <span class="mono">auth.monaafor.me</span> using RFC 8414/9728 discovery, Client ID Metadata Documents, RFC 7591 dynamic registration, or RFC 8628 device pairing. Global US / EU / IN <span class="mono">monaa.dev/mcp</span> nodes verify <span class="mono">Ed25519</span> tokens locally in microseconds.
+          </p>
+        </div>
+
+        <div class="connect-grid">
+          <article class="connect-card">
+            <div class="card-top">
+              <div>
+                <span class="client-tag mono">MCP HTTP</span>
+                <h3>Google Antigravity</h3>
+              </div>
+              <span class="pill-free mono">OAuth 2.1</span>
+            </div>
+            <p>Add <span class="mono">monaa.dev/mcp</span> in Antigravity MCP Servers. Sign in once in the browser when prompted&mdash;no API key pasted to disk.</p>
+            <pre class="code-box"><code id="cfg-antigravity">{
+  "mcpServers": {
+    "monaa": {
+      "url": "https://monaa.dev/mcp"
+    }
+  }
+}</code></pre>
+            <div class="card-actions">
+              <button class="copy-btn" type="button" data-copy-target="cfg-antigravity">Copy JSON</button>
+              <a class="link-btn" href="https://auth.monaafor.me/.well-known/oauth-authorization-server" target="_blank" rel="noopener noreferrer">OAuth Spec &nearr;</a>
+            </div>
+          </article>
+
+          <article class="connect-card">
+            <div class="card-top">
+              <div>
+                <span class="client-tag mono">CLAUDE</span>
+                <h3>Claude (Web, Desktop &amp; Code)</h3>
+              </div>
+              <span class="pill-free mono">PKCE S256</span>
+            </div>
+            <p>Run the CLI command for Claude Code, or paste <span class="mono">https://monaa.dev/mcp</span> inside Settings &rarr; Connectors for Claude Web and Desktop.</p>
+            <pre class="code-box"><code id="cfg-claude">claude mcp add --transport http monaa https://monaa.dev/mcp</code></pre>
+            <div class="card-actions">
+              <button class="copy-btn" type="button" data-copy-target="cfg-claude">Copy Command</button>
+              <button class="copy-btn ghost" type="button" data-copy-text="https://monaa.dev/mcp">Copy URL</button>
+            </div>
+          </article>
+
+          <article class="connect-card">
+            <div class="card-top">
+              <div>
+                <span class="client-tag mono">IDE</span>
+                <h3>Cursor</h3>
+              </div>
+              <span class="pill-free mono">1-Click Install</span>
+            </div>
+            <p>Install directly with Cursor&rsquo;s deep-link handler or copy the <span class="mono">.cursor/mcp.json</span> entry into your workspace.</p>
+            <pre class="code-box"><code id="cfg-cursor">{
+  "mcpServers": {
+    "monaa": {
+      "url": "https://monaa.dev/mcp"
+    }
+  }
+}</code></pre>
+            <div class="card-actions">
+              <a class="btn-inline-primary" id="cursor-deeplink" href="#">Open in Cursor &rarr;</a>
+              <button class="copy-btn" type="button" data-copy-target="cfg-cursor">Copy JSON</button>
+            </div>
+          </article>
+
+          <article class="connect-card">
+            <div class="card-top">
+              <div>
+                <span class="client-tag mono">IDE</span>
+                <h3>Windsurf &amp; VS Code</h3>
+              </div>
+              <span class="pill-free mono">Side-Panel .vsix</span>
+            </div>
+            <p>Connect via Streamable HTTP or load the reproducible pure-Rust <span class="mono">monaa-sidepanel-0.1.0.vsix</span> extension directly in your editor.</p>
+            <pre class="code-box"><code id="cfg-windsurf">{
+  "mcpServers": {
+    "monaa": {
+      "serverUrl": "https://monaa.dev/mcp"
+    }
+  }
+}</code></pre>
+            <div class="card-actions">
+              <button class="copy-btn" type="button" data-copy-target="cfg-windsurf">Copy JSON</button>
+              <a class="link-btn" href="https://registry.modelcontextprotocol.io/?search=monaa-guard" target="_blank" rel="noopener noreferrer">MCP Registry &nearr;</a>
+            </div>
+          </article>
+
+          <article class="connect-card">
+            <div class="card-top">
+              <div>
+                <span class="client-tag mono">CONNECTORS</span>
+                <h3>ChatGPT Connectors</h3>
+              </div>
+              <span class="pill-free mono">RFC 9728</span>
+            </div>
+            <p>Open ChatGPT &rarr; Settings &rarr; Connectors &rarr; Create, enter the remote Streamable HTTP URL below, and complete 1-click OAuth consent.</p>
+            <pre class="code-box"><code id="cfg-chatgpt">https://monaa.dev/mcp</code></pre>
+            <div class="card-actions">
+              <button class="copy-btn" type="button" data-copy-target="cfg-chatgpt">Copy Server URL</button>
+              <a class="link-btn" href="https://auth.monaafor.me/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI 3.1 &nearr;</a>
+            </div>
+          </article>
+
+          <article class="connect-card">
+            <div class="card-top">
+              <div>
+                <span class="client-tag mono">TERMINAL</span>
+                <h3><span class="mono">monaa</span> CLI &amp; Open-Source Core</h3>
+              </div>
+              <span class="pill-free mono">RFC 8628</span>
+            </div>
+            <p>Pair headless shells with a device code or run local guard diagnostics in a single command.</p>
+            <pre class="code-box"><code id="cfg-cli">monaa login &amp;&amp; npx -y monaa-guard doctor</code></pre>
+            <div class="card-actions">
+              <button class="copy-btn" type="button" data-copy-target="cfg-cli">Copy CLI</button>
+              <a class="link-btn" href="https://auth.monaafor.me/pair" target="_blank" rel="noopener noreferrer">Open /pair &nearr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="copy-toast" id="copy-toast" role="status" aria-live="polite" hidden>Copied to clipboard</div>
+      </div>
+    </section>
+
+    <section class="endpoints-section" aria-label="Live protocol endpoints">
+      <div class="container endpoints-bar">
+        <div>
+          <span class="section-kicker mono">OPEN STANDARDS &middot; INSPECTABLE LIVE</span>
+          <h3>Protocol discovery &amp; cryptographic endpoints</h3>
+        </div>
+        <div class="endpoint-chips mono">
+          <a href="https://auth.monaafor.me/.well-known/oauth-authorization-server" target="_blank" rel="noopener noreferrer">RFC 8414 Metadata</a>
+          <a href="https://auth.monaafor.me/.well-known/jwks.json" target="_blank" rel="noopener noreferrer">Ed25519 JWKS</a>
+          <a href="https://auth.monaafor.me/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI 3.1</a>
+          <a href="https://auth.monaafor.me/pair" target="_blank" rel="noopener noreferrer">Device Pair</a>
+          <a href="https://auth.monaafor.me/health" target="_blank" rel="noopener noreferrer">Health JSON</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="" width="24" height="24">
+        <span><strong>MONAA Co.</strong> &middot; MONAA Systems &amp; Research &middot; monaafor.me</span>
+      </div>
+      <div class="footer-links mono">
+        <a href="https://monaa.dev" target="_blank" rel="noopener noreferrer">monaa.dev</a>
+        <a href="https://monaa.tech" target="_blank" rel="noopener noreferrer">monaa.tech</a>
+        <a href="https://crates.io/crates/monaa-guard" target="_blank" rel="noopener noreferrer">crates.io</a>
+        <a href="https://github.com/monaa-research/monaa-guard" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://monaa.tech/legal" target="_blank" rel="noopener noreferrer">Privacy &amp; Legal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
